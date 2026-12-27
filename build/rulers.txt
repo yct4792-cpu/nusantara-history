@@ -1,0 +1,255 @@
+@funan
+混盘况|Hun Pan-huang|180|220|以计离间各邑，扩大扶南。|Enlarged Funan by setting its towns against each other.|a
+范蔓（范师蔓）|Fan Shiman|205|225|造大船征服周边十余国。|Built great ships and subdued a dozen neighbours.|a
+范旃|Fan Zhan|225|245|遣使印度与中国。|Sent envoys to India and China.|a
+憍陈如·阇耶跋摩|Kaundinya Jayavarman|478|514|向南齐、梁朝贡，梁封“安南将军、扶南王”。|Sent missions to China and received a Liang title.|a|d514
+留陀跋摩|Rudravarman|514|550|扶南最后一位见于记载的强君。|Last strong king of Funan on record.|a
+@champa
+区连|Sri Mara|192|220|在汉朝日南郡南部起事立国（林邑）。|Broke from Han rule and founded Linyi.|a
+范胡达（拔陀罗跋摩）|Bhadravarman I|380|413|在美山建湿婆神庙。|Built the first Shiva temple at My Son.|a
+因陀罗跋摩二世|Indravarman II|875|898|建因陀罗补罗佛寺。|Founded the Indrapura capital and Dong Duong monastery.|a
+阇耶僧诃跋摩三世|Jaya Simhavarman III|1288|1307|娶越南玄珍公主与爪哇公主。|Married the Vietnamese princess Huyen Tran and a Javanese princess.
+制蓬峨|Che Bong Nga|1360|1390|多次攻入升龙，占婆最后的强盛时期。|Sacked Thang Long several times, the last great age of Champa.|a|d1390
+@north
+征侧|Trung Trac|40|43|与妹征贰起兵反汉称王。|Led a revolt against Han rule with her sister Trung Nhi.|d43
+李贲|Ly Bi|544|548|建万春国，自称南越帝。|Founded the state of Van Xuan.|d548
+吴权|Ngo Quyen|939|944|白藤江之战后称王。|Took the royal title after Bach Dang.|b898|d944
+@chenla
+拔婆跋摩一世|Bhavavarman I|550|600|与其弟摩诃因陀罗跋摩征服扶南。|With his brother conquered Funan.|a
+伊奢那跋摩一世|Isanavarman I|616|637|建都伊奢那补罗。|Built the capital Isanapura.|a
+阇耶跋摩一世|Jayavarman I|657|681|真腊最后的强君。|Last strong ruler before the split.|a
+@kedah
+摩诃德拉跋摩王（传说）|Merong Mahawangsa (legend)|400|450|《吉打纪年》记载的开国者。|Founder in the Kedah Annals.|a
+苏丹慕扎法沙|Sultan Mudzaffar Shah|1136|1179|传说中首位改信伊斯兰的吉打统治者，年代有争议。|Traditionally the first Muslim ruler of Kedah; the date is disputed.|a
+@kutai
+库东加|Kudungga|350|375|古泰王统的始祖。|Ancestor of the Kutai line.|a
+牟罗跋摩|Mulawarman|400|446|石柱碑记其布施。|His pillar inscriptions record great gifts.|a
+@tarum
+补那跋摩|Purnawarman|395|434|开运河、治水患，留下脚印石刻。|Dug canals and left footprint inscriptions.|a
+@kalingga
+悉莫女王|Queen Sima|674|695|以执法严明著称。|Famed for strict justice.|a
+@melayu
+末罗瑜王特里布哇纳|Mauli Warmadewa|1286|1316|接受爪哇信诃沙里的不空羂索观音像。|Received the Amoghapasa statue sent from Java.|a
+@srivijaya
+阇耶纳萨|Dapunta Hyang Jayanasa|671|702|683年起兵远行的碑铭主人，立国扩张。|The king of the 683 inscription who expanded the realm.|a
+婆罗弗多罗|Balaputradewa|850|880|夏连特拉王子，执掌室利佛逝，在那烂陀捐建僧房。|A Sailendra prince ruling Srivijaya who endowed a house at Nalanda.|a
+朱罗摩尼跋摩提婆|Culamanivarmadeva|988|1006|在印度南部建佛寺，向宋朝贡。|Built a temple in south India and sent missions to Song China.|a
+桑格拉马维阇耶东加跋摩|Sangrama Vijayottunggavarman|1008|1025|1025年朱罗远征中被俘。|Captured in the Chola raid of 1025.|a
+@mataram
+桑贾耶|Sanjaya|732|746|732年坎加尔碑记其即位。|His reign opens with the Canggal inscription of 732.|a
+毗湿奴（达罗尼因陀罗）|Dharanindra|780|800|夏连特拉王，势力远及大陆。|Sailendra king whose raids reached the mainland.|a
+三摩罗图伽|Samaratungga|812|833|婆罗浮屠建成时期的君主。|King when Borobudur was completed.|a
+比卡丹|Rakai Pikatan|838|855|与夏连特拉公主联姻，与普兰巴南有关。|Married a Sailendra princess; linked with Prambanan.|a
+巴里栋|Balitung|899|911|留下记列诸王的碑铭。|His inscription lists the kings before him.|a
+辛多克|Mpu Sindok|929|947|把王都迁到东爪哇。|Moved the court to East Java.|a
+达摩旺夏|Dharmawangsa Teguh|991|1016|进攻室利佛逝，1016年死于突袭。|Attacked Srivijaya and died in a counter-strike.|a
+艾尔朗加|Airlangga|1019|1042|重建王国，晚年一分为二给两子。|Rebuilt the kingdom and divided it between two sons.|b991|d1049
+@kediri
+阇耶婆耶|Jayabaya|1135|1159|以《阇耶婆耶预言》闻名。|Remembered for the Jayabaya prophecies.|a
+格尔塔查亚|Kertajaya|1200|1222|被庚·安洛击败。|Defeated by Ken Arok.|a|d1222
+@sunda
+塔鲁斯巴瓦|Tarusbawa|669|723|从多罗磨分出立国。|Founded Sunda out of Tarumanagara.|a
+斯里·巴杜加（西利旺宜）|Sri Baduga Maharaja|1482|1521|巽他盛世，传说中的西利旺宜王。|The golden age; the legendary King Siliwangi.|a
+@angkor
+阇耶跋摩二世|Jayavarman II|802|835|在荔枝山行灌顶，开创吴哥王统。|Consecrated on Mount Kulen, founding the Angkor line.|a
+因陀罗跋摩一世|Indravarman I|877|889|开大水库与寺山。|Built great reservoirs and temple mountains.|a
+耶输跋摩一世|Yasovarman I|889|910|定都吴哥。|Made Angkor the capital.|a
+罗贞陀罗跋摩二世|Rajendravarman II|944|968|攻占婆。|Campaigned against Champa.|a
+苏利耶跋摩一世|Suryavarman I|1002|1050|势力西达湄南河流域。|Extended rule into the Chao Phraya basin.|a
+苏利耶跋摩二世|Suryavarman II|1113|1150|建吴哥窟，遣使宋朝。|Built Angkor Wat and sent missions to Song China.|a
+阇耶跋摩七世|Jayavarman VII|1181|1218|击退占婆，建大吴哥、医院与驿道。|Drove out the Cham and built Angkor Thom, hospitals and rest houses.|b1125|d1218|a
+蓬黑阿·亚特|Ponhea Yat|1431|1463|弃吴哥，南迁至金边一带。|Left Angkor for the Phnom Penh area.|a
+@pagan
+阿奴律陀|Anawrahta|1044|1077|统一缅甸，攻直通，推行上座部佛教。|Unified Burma, took Thaton and backed Theravada.|b1014|d1077
+江喜陀|Kyansittha|1084|1112|修建阿难陀寺。|Built the Ananda Temple.|a
+阿隆悉都|Alaungsithu|1112|1167|长寿君主，巡行边地。|A long-lived king who toured his frontiers.|a
+那罗梯诃波帝|Narathihapate|1256|1287|蒙古入侵时的国王。|King during the Mongol invasions.|d1287
+@daiviet
+丁部领|Dinh Bo Linh|968|979|平定十二使君，国号大瞿越。|Ended the age of the twelve warlords.|b924|d979
+黎桓|Le Hoan|980|1005|击退宋军。|Beat off a Song invasion.|b941|d1005
+李公蕴（李太祖）|Ly Cong Uan|1009|1028|迁都升龙。|Moved the capital to Thang Long.|b974|d1028
+李圣宗|Ly Thanh Tong|1054|1072|改国号大越，建文庙。|Named the state Dai Viet and built the Temple of Literature.|b1023|d1072
+陈太宗|Tran Thai Tong|1225|1258|陈朝开国，首次击退蒙古。|First Tran emperor; repelled the first Mongol attack.|b1218|d1277
+陈仁宗|Tran Nhan Tong|1278|1293|两次抗元胜利后出家创竹林禅派。|Beat two Yuan invasions, then founded the Truc Lam Zen school.|b1258|d1308
+@tondo
+阿耶王（吕宋拉惹）|Lakandula|1558|1575|马尼拉湾东都的首领，归附西班牙。|Lord of Tondo who submitted to Spain.|a
+苏莱曼拉惹|Rajah Sulayman|1570|1575|马尼拉的穆斯林首领，抵抗西班牙。|Muslim ruler of Manila who resisted Spain.|a
+胡马邦拉惹|Rajah Humabon|1500|1521|宿务首领，接待麦哲伦。|Ruler of Cebu who received Magellan.|a
+拉普拉普|Lapulapu|1510|1542|麦克坦首领，1521年击退麦哲伦。|Chief of Mactan who defeated Magellan in 1521.|a
+@bali
+乌达雅纳|Udayana|989|1011|艾尔朗加之父。|Father of Airlangga.|a
+达勒姆·瓦图伦贡|Dalem Waturenggong|1460|1550|格尔格尔盛世。|The height of the Gelgel court.|a
+@singhasari
+庚·安洛|Ken Arok|1222|1227|出身平民，开创拉查萨王统。|A commoner who founded the Rajasa line.|d1227
+毗湿奴瓦尔达纳|Wisnuwardhana|1248|1268|稳定王国。|Steadied the kingdom.|a
+格尔塔纳加拉|Kertanegara|1268|1292|远征苏门答腊，拒绝元使。|Sent forces to Sumatra and defied the Yuan.|d1292
+@majapahit
+罗登·韦查耶（格尔塔拉查萨）|Raden Wijaya|1293|1309|借元军击败叛臣，再赶走元军。|Used the Mongols against a rebel, then drove them out.|d1309
+阇耶纳加拉|Jayanegara|1309|1328|叛乱频繁，加查·玛达救驾。|A reign of revolts in which Gajah Mada saved him.|b1294|d1328
+特丽布瓦纳女王|Tribhuwana Wijayatunggadewi|1328|1350|任用加查·玛达为首相，征服巴厘。|Made Gajah Mada prime minister and conquered Bali.|d1372
+哈延·武禄|Hayam Wuruk|1350|1389|鼎盛时代。|The golden age.|b1334|d1389
+维克拉马瓦尔达纳|Wikramawardhana|1389|1429|与东宫内战（帕雷格雷格）。|Fought the Paregreg civil war.|a|d1429
+苏希达女王|Suhita|1429|1447|内战后的女君主。|A queen after the civil war.|a
+吉林德拉瓦尔达纳|Girindrawardhana (Ranawijaya)|1474|1498|最后一批有碑铭可证的君主之一。|One of the last kings attested by inscriptions.|a
+@sukhothai
+室利·膺沙罗铁|Si Inthrathit|1238|1270|摆脱高棉称王。|Broke from the Khmer.|a
+兰甘亨|Ramkhamhaeng|1279|1298|扩张版图，向元朝遣使。|Spread the kingdom and sent missions to the Yuan.|d1298|a
+立泰（昙摩罗阇一世）|Maha Thammaracha I (Lithai)|1347|1368|虔信佛教，著《三界论》。|A devout king who wrote a Buddhist cosmology.|a
+@lanna
+孟莱王|Mangrai|1292|1311|建清迈，联合素可泰与帕尧。|Founded Chiang Mai in league with Sukhothai and Phayao.|b1238|d1311
+提洛卡拉王|Tilokaraj|1441|1487|兰纳盛世，主持佛典结集。|The golden age; hosted a Buddhist council.|b1409|d1487
+@lanxang
+法昂|Fa Ngum|1353|1372|统一老挝。|United the Lao lands.|b1316|d1393
+赛塔提拉|Setthathirath|1548|1571|迁都万象，抗缅。|Moved to Vientiane and resisted Burma.|b1534|d1571
+苏里亚·旺萨|Sourigna Vongsa|1637|1694|长期和平繁荣。|A long peaceful reign.|a
+@ayutthaya
+乌通王（拉玛提菩提一世）|Ramathibodi I|1351|1369|建阿瑜陀耶城。|Founded Ayutthaya.|b1314|d1369
+波隆摩·罗阇二世|Borommarachathirat II|1424|1448|攻占吴哥。|Took Angkor.|a
+戴莱洛迦纳|Trailok|1448|1488|确立官制与等级制度。|Set up the system of ranks and offices.|b1431|d1488
+纳黎萱大帝|Naresuan|1590|1605|摆脱缅甸，象战传奇。|Freed Siam from Burma; the elephant duel.|b1555|d1605
+纳莱王|Narai|1656|1688|与法国、波斯等往来。|Opened ties with France, Persia and others.|b1632|d1688
+厄伽陀王|Ekkathat|1758|1767|城破时的国王。|King when the city fell.|b1718|d1767
+@pasai
+马利克·沙里|Malik al-Salih|1267|1297|巴赛第一任苏丹。|First sultan of Pasai.|a|d1297
+马利克·扎希尔|Malik al-Zahir II|1326|1345|接待伊本·白图泰。|Received Ibn Battuta.|a
+@tumasik
+桑尼拉乌他马|Sang Nila Utama|1299|1347|传说中命名“狮城”的王子。|The prince said to have named Singapura.|a
+拜里米苏拉|Parameswara|1389|1398|新加坡末代君主，后创马六甲。|Last lord of Singapura, then founder of Melaka.|a
+@pagaruyung
+阿迪提亚瓦尔曼|Adityawarman|1347|1375|在满者伯夷长大的米南加保王。|A Minangkabau king raised at Majapahit.|a
+@avapegu
+他多明帕耶|Thado Minbya|1364|1367|建阿瓦城。|Founded Ava.|d1367
+明吉斯伐修寄|Minkhaung I|1400|1421|与勃固王亚扎底律长期交战。|Fought Razadarit of Pegu.|a
+亚扎底律|Razadarit|1384|1421|勃固孟王，名将。|Warrior king of Mon Pegu.|b1368|d1421
+信修浮女王|Shin Sawbu|1454|1471|缅甸少见的女王。|A rare reigning queen.|b1394|d1471
+@melaka
+拜里米苏拉|Parameswara|1400|1414|建马六甲，亲访明朝。|Founded Melaka and visited Ming China.|a|d1414
+苏丹穆罕默德沙|Sultan Muhammad Shah|1424|1444|确立宫廷礼制。|Set the court's customs.|a
+苏丹慕扎法沙|Sultan Muzaffar Shah|1446|1459|击退暹罗，确立伊斯兰国格。|Beat off Siam and made Islam the state faith.|d1459
+苏丹曼苏尔沙|Sultan Mansur Shah|1459|1477|版图与声望顶峰。|The peak of power and fame.|d1477
+苏丹阿劳丁|Sultan Alauddin Riayat Shah|1477|1488|以治安严明著称。|Known for keeping order.|d1488
+苏丹马末沙|Sultan Mahmud Shah|1488|1511|马六甲陷落，南走继续抗葡。|Lost the city and fought on from the south.|d1528
+@le
+黎利（黎太祖）|Le Loi|1428|1433|逐明军建后黎。|Expelled the Ming.|b1385|d1433
+黎圣宗|Le Thanh Tong|1460|1497|改革盛世，攻占婆。|Great reformer who broke Champa.|b1442|d1497
+@toungoo
+莽瑞体|Tabinshwehti|1530|1550|统一大部缅甸。|Unified most of Burma.|b1516|d1550
+莽应龙|Bayinnaung|1550|1581|征服暹罗、兰纳、澜沧。|Conquered Siam, Lan Na and Lan Xang.|b1516|d1581
+阿那毕隆|Anaukpetlun|1605|1628|重新统一，逐葡萄牙人出沙廉。|Reunified the realm and drove the Portuguese from Syriam.|b1578|d1628
+@demak
+拉登·巴达|Raden Patah|1475|1518|九圣支持下建国。|Founded the state with the saints' support.|a|d1518
+帕提·乌努斯|Pati Unus|1518|1521|渡海攻马六甲。|Led a fleet against Melaka.|a|d1521
+特伦加纳|Trenggana|1521|1546|扩张至东爪哇。|Spread into East Java.|a|d1546
+@brunei
+苏丹穆罕默德沙|Sultan Muhammad Shah|1368|1402|首任苏丹。|First sultan.|a
+麻那惹加那|Ma-na-ja-ka-na (King of Boni)|1405|1408|访明病逝南京的渤泥王。|The king of Boni who died in Nanjing.|d1408
+苏丹博尔基亚|Sultan Bolkiah|1485|1524|海上鼎盛。|The maritime golden age.|a
+苏丹哈桑|Sultan Hassan|1582|1598|整顿法度。|Ordered the realm's laws.|a
+苏丹阿都慕敏|Sultan Abdul Momin|1852|1885|大量割让土地。|Ceded much territory.|d1885
+苏丹哈欣|Sultan Hashim Jalilul Alam|1885|1906|接受英国保护与参政官。|Accepted protection and a British Resident.|b1825|d1906
+苏丹赛福鼎三世|Sultan Omar Ali Saifuddien III|1950|1967|以石油建设国家，让位。|Built with oil money, then abdicated.|b1914|d1986
+苏丹哈桑纳尔|Sultan Hassanal Bolkiah|1967|2026|现任苏丹兼首相。|Sultan and head of government today.|b1946
+@sulu
+沙里夫·哈希姆|Sharif ul-Hashim|1450|1480|阿拉伯裔开国者。|Founder of Arab descent.|a
+苏丹阿里穆丁一世|Sultan Alimuddin I|1735|1773|一度受洗，经历曲折。|A turbulent reign that included baptism in Manila.|a
+苏丹贾马鲁拉·阿赞|Sultan Jamalul Azam|1862|1881|签署1878年北婆罗洲协议与投降西班牙协定。|Signed the 1878 North Borneo grant and a treaty with Spain.|d1881
+苏丹贾马鲁·基拉姆二世|Sultan Jamalul Kiram II|1894|1936|1915年放弃政治权力。|Gave up political power in 1915.|b1868|d1936
+@ternate
+苏丹哈伊龙|Sultan Hairun|1535|1570|被葡萄牙人杀害。|Murdered by the Portuguese.|d1570
+苏丹巴布拉|Sultan Babullah|1570|1583|驱逐葡人，势力鼎盛。|Expelled the Portuguese and widened the realm.|b1528|d1583
+苏丹赛义夫丁|Sultan Sibori|1675|1691|被迫订立臣属条约。|Forced into vassalage.|a
+@tidore
+苏丹曼苏尔|Sultan al-Mansur|1512|1526|接待麦哲伦船队余部。|Welcomed the survivors of Magellan's fleet.|a
+苏丹努库|Sultan Nuku|1797|1805|抗荷复国英雄。|Won back his realm from the Dutch.|b1738|d1805
+@gowa
+苏丹阿劳丁|Sultan Alauddin|1593|1639|首位穆斯林国王。|First Muslim king.|b1586|d1639
+苏丹哈山努丁|Sultan Hasanuddin|1653|1669|抗荷“东方雄鸡”。|The “Rooster of the East” who fought the Dutch.|b1631|d1670
+@maguindanao
+沙里夫·卡本苏万|Sharif Kabungsuwan|1515|1543|传自柔佛的开国者。|Founder said to come from Johor.|a
+苏丹库达拉特|Sultan Kudarat|1619|1671|抵抗西班牙。|Held off Spain.|b1581|d1671
+@aceh
+阿里·穆哈亚特·沙|Ali Mughayat Syah|1514|1530|建国并赶走葡人据点。|Founded the state and cleared Portuguese posts.|d1530
+阿劳丁·卡哈尔|Alauddin al-Kahar|1537|1571|向奥斯曼求援。|Sought Ottoman help.|d1571
+伊斯干达·慕达|Iskandar Muda|1607|1636|鼎盛时代。|The golden age.|b1583|d1636
+萨菲亚图丁女王|Sultana Safiatuddin|1641|1675|亚齐首位女苏丹。|First reigning sultana.|b1612|d1675
+穆罕默德·达乌德·沙|Muhammad Daud Syah|1874|1903|抗荷末代苏丹。|Last sultan, who fought the Dutch.|d1939
+@banten
+哈沙努丁|Maulana Hasanuddin|1552|1570|首任苏丹。|First sultan.|a
+阿贡·蒂尔塔亚萨|Sultan Ageng Tirtayasa|1651|1683|贸易鼎盛，抗荷。|Trade boomed; he resisted the VOC.|b1631|d1692
+@johor
+阿劳丁二世|Alauddin Riayat Shah II|1528|1564|建柔佛王朝。|Founded the Johor line.|a
+苏丹阿都贾里尔三世|Sultan Abdul Jalil Shah III|1623|1677|联荷取马六甲。|Allied with the Dutch against Melaka.|a
+苏丹马末沙二世|Sultan Mahmud Shah II|1685|1699|被臣下所杀，马六甲直系断绝。|Assassinated, ending the direct Melaka line.|d1699
+苏丹苏莱曼|Sultan Sulaiman Badrul Alam Shah|1722|1760|依靠布吉斯人复位。|Restored with Bugis help.|d1760
+苏丹胡先|Sultan Hussein Shah|1819|1835|莱佛士扶立于新加坡。|Installed at Singapore by Raffles.|b1776|d1835
+@perak
+苏丹慕扎法沙一世|Sultan Muzaffar Shah I|1528|1549|马六甲王子建国。|A Melaka prince who founded the line.|a
+苏丹阿都拉|Sultan Abdullah Muhammad Shah II|1874|1877|签《邦咯条约》，后被流放。|Signed Pangkor, then was exiled.|b1842|d1922
+@patani
+绿女王（拉惹希贾乌）|Raja Hijau|1584|1616|贸易盛世的首位女王。|First of the queens in the trading boom.|d1616
+蓝女王（拉惹比鲁）|Raja Biru|1616|1624|绿女王之妹。|Sister of the Green Queen.|d1624
+紫女王（拉惹翁古）|Raja Ungu|1624|1635|抗暹。|Defied Siam.|d1635
+黄女王（拉惹库宁）|Raja Kuning|1635|1649|女王时代末期。|End of the age of queens.|a
+@matar2
+塞诺巴蒂|Panembahan Senopati|1586|1601|马打兰开国。|Founder of Mataram.|d1601
+阿贡苏丹|Sultan Agung|1613|1645|几乎统一爪哇。|Nearly unified Java.|b1593|d1645
+阿芒古拉特一世|Amangkurat I|1646|1677|专制引发叛乱。|Harsh rule that set off revolt.|b1619|d1677
+帕库布沃诺二世|Pakubuwono II|1726|1749|迁都梭罗，国土大失。|Moved to Surakarta after great losses.|b1711|d1749
+@portmelaka
+阿方索·德·阿尔布开克|Afonso de Albuquerque|1511|1512|夺取马六甲。|Took Melaka.|b1453|d1515
+@spanph
+黎牙实比|Miguel Lopez de Legazpi|1565|1572|首任总督，建马尼拉城。|First governor, founder of Spanish Manila.|b1502|d1572
+拉蒙·布兰科|Ramon Blanco|1893|1896|革命爆发时的总督。|Governor when revolution broke out.|b1833|d1906
+@voc
+燕·彼得斯·昆|Jan Pieterszoon Coen|1619|1629|建巴达维亚，血洗班达。|Founded Batavia and devastated Banda.|b1587|d1629
+范·伊姆霍夫|G. W. van Imhoff|1743|1750|红溪惨案后整顿。|Reorganised after the 1740 massacre.|b1705|d1750
+@bugis
+拉惹哈芝|Raja Haji|1777|1784|第四任廖内副王，战死马六甲。|Fourth Yang Dipertuan Muda, killed at Melaka.|b1727|d1784
+拉惹阿里哈芝|Raja Ali Haji|1845|1873|廖内学者，为马来语立范。|Riau scholar who set standards for Malay.|b1808|d1873
+@konbaung
+雍籍牙|Alaungpaya|1752|1760|重新统一缅甸。|Reunified Burma.|b1714|d1760
+信漂信|Hsinbyushin|1763|1776|灭阿瑜陀耶，抗清。|Destroyed Ayutthaya and resisted the Qing.|b1736|d1776
+波道帕耶|Bodawpaya|1782|1819|吞并阿拉干。|Annexed Arakan.|b1745|d1819
+敏东王|Mindon|1853|1878|迁都曼德勒，改革。|Moved to Mandalay and reformed.|b1808|d1878
+锡袍王|Thibaw|1878|1885|末代国王，流放印度。|Last king, exiled to India.|b1859|d1916
+@chakri
+郑信（达信王）|Taksin|1767|1782|驱缅复国。|Drove out the Burmese.|b1734|d1782
+拉玛一世|Rama I|1782|1809|建曼谷王朝。|Founded the Bangkok dynasty.|b1737|d1809
+拉玛三世|Rama III|1824|1851|与华贸易兴盛。|A boom in the China trade.|b1788|d1851
+拉玛四世（蒙固）|Rama IV (Mongkut)|1851|1868|开放贸易，签鲍林条约。|Opened trade by the Bowring Treaty.|b1804|d1868
+拉玛五世（朱拉隆功）|Rama V (Chulalongkorn)|1868|1910|现代化改革，废奴。|Modernised and ended slavery.|b1853|d1910
+拉玛六世|Rama VI|1910|1925|提倡民族主义。|Promoted nationalism.|b1881|d1925
+拉玛七世|Rama VII|1925|1935|1932年接受立宪，后退位。|Accepted a constitution and later abdicated.|b1893|d1941
+拉玛九世（普密蓬）|Rama IX (Bhumibol)|1946|2016|在位70年。|Reigned for 70 years.|b1927|d2016
+拉玛十世|Rama X (Vajiralongkorn)|2016|2026|现任国王。|The current king.|b1952
+@courts
+哈孟古布沃诺一世|Hamengkubuwono I|1755|1792|建日惹。|Founded Yogyakarta.|b1717|d1792
+哈孟古布沃诺九世|Hamengkubuwono IX|1940|1988|支持共和国，曾任副总统。|Backed the Republic and later served as vice president.|b1912|d1988
+哈孟古布沃诺十世|Hamengkubuwono X|1989|2026|现任苏丹兼特区首长。|Sultan and governor today.|b1946
+@siak
+拉惹·克齐尔|Raja Kecil|1723|1746|争柔佛后建西亚克。|Founded Siak after contesting Johor.|a
+苏丹沙里夫·卡西姆二世|Sultan Syarif Kasim II|1915|1946|把王权与财富献给共和国。|Gave his realm and wealth to the Republic.|b1893|d1968
+@lanfang
+罗芳伯|Luo Fangbo|1777|1795|兰芳公司首任大总制。|First head of the Lanfang company.|b1738|d1795
+刘阿生|Liu Asheng|1848|1876|末期较长任的首领。|A long-serving late headman.|a
+@nguyen
+嘉隆帝|Gia Long|1802|1820|统一越南。|Unified Vietnam.|b1762|d1820
+明命帝|Minh Mang|1820|1841|中央集权，控制柬埔寨。|Centralised rule and held Cambodia.|b1791|d1841
+嗣德帝|Tu Duc|1847|1883|法国入侵时代。|The years of French invasion.|b1829|d1883
+咸宜帝|Ham Nghi|1884|1885|起兵勤王抗法。|Raised the royal cause against France.|b1871|d1944
+保大帝|Bao Dai|1926|1945|阮朝末帝。|Last Nguyen emperor.|b1913|d1997
+@straits
+托马斯·莱佛士|Stamford Raffles|1819|1823|建立英属新加坡。|Set up British Singapore.|b1781|d1826
+弗朗西斯·莱特|Francis Light|1786|1794|占领槟榔屿。|Took Penang.|b1740|d1794
+瑞天咸|Frank Swettenham|1901|1904|海峡总督兼马来联邦高级专员。|Governor and High Commissioner.|b1850|d1946
+@sarawak
+詹姆斯·布洛克|James Brooke|1841|1868|首任白人拉惹。|First White Rajah.|b1803|d1868
+查尔斯·布洛克|Charles Brooke|1868|1917|扩地、建设。|Expanded and built.|b1829|d1917
+维纳·布洛克|Vyner Brooke|1917|1946|把砂拉越让给英王。|Ceded Sarawak to the Crown.|b1874|d1963
+@indies
+范·登·博世|Johannes van den Bosch|1830|1833|推行强迫种植制。|Brought in forced cultivation.|b1780|d1844
+范·赫茨|J. B. van Heutsz|1904|1909|征服亚齐的总督。|Governor-general who subdued Aceh.|b1851|d1924
+@usph
+麦克阿瑟（父）|Arthur MacArthur|1900|1901|军事总督。|Military governor.|b1845|d1912
+塔夫脱|William Howard Taft|1901|1903|首任文官总督。|First civil governor.|b1857|d1930
+奎松|Manuel Quezon|1935|1944|自治邦总统。|President of the Commonwealth.|b1878|d1944

@@ -1,0 +1,93 @@
+@id
+苏加诺|Sukarno|总统|President|1945|1967|开国总统；万隆会议主人；1965年后失势。|Founding president, host of Bandung; lost power after 1965.
+苏哈托|Suharto|总统|President|1967|1998|“新秩序”长期执政，经济增长与高压并存。|The long New Order: growth and repression.
+哈比比|B. J. Habibie|总统|President|1998|1999|放开新闻与政党，同意东帝汶公投。|Freed press and parties; agreed to the East Timor vote.
+瓦希德|Abdurrahman Wahid|总统|President|1999|2001|宗教领袖，包容政策。|Religious leader known for pluralism.
+梅加瓦蒂|Megawati Sukarnoputri|总统|President|2001|2004|首位女总统。|First woman president.
+苏西洛|Susilo Bambang Yudhoyono|总统|President|2004|2014|首位直选总统，亚齐和平。|First directly elected; peace in Aceh.
+佐科|Joko Widodo|总统|President|2014|2024|基建与新首都。|Infrastructure and the new capital.
+普拉博沃|Prabowo Subianto|总统|President|2024|2026|现任总统。2026年11月副总统吉布兰辞职，12月由安迪·阿姆兰接任。|President today. Vice President Gibran resigned in November 2026; Andi Amran Sulaiman was chosen in December.
+@my
+东姑阿都拉曼|Tunku Abdul Rahman|首相|Prime Minister|1957|1970|独立之父，1963年组成马来西亚。|Father of independence; formed Malaysia in 1963.
+敦拉萨|Abdul Razak Hussein|首相|Prime Minister|1970|1976|新经济政策，与中国建交。|New Economic Policy; ties with China.
+胡先翁|Hussein Onn|首相|Prime Minister|1976|1981|强调团结。|Stressed unity.
+马哈迪|Mahathir Mohamad|首相|Prime Minister|1981|2003|工业化与“向东看”。2018至2020年再任。|Industrialisation and Look East; served again 2018–20.
+阿都拉巴达威|Abdullah Ahmad Badawi|首相|Prime Minister|2003|2009|较开放的作风。|A gentler style.
+纳吉|Najib Razak|首相|Prime Minister|2009|2018|后因1MDB案定罪。|Later convicted in the 1MDB case.
+马哈迪（二任）|Mahathir Mohamad (second term)|首相|Prime Minister|2018|2020|首次政党轮替。|The first change of ruling coalition.
+慕尤丁|Muhyiddin Yassin|首相|Prime Minister|2020|2021|疫情时期。|The pandemic years.
+依斯迈沙比里|Ismail Sabri Yaakob|首相|Prime Minister|2021|2022|过渡政府。|An interim government.
+安华|Anwar Ibrahim|首相|Prime Minister|2022|2026|现任首相。2026年12月国阵撤出政府，安华称仍掌握国会多数。|Prime minister today. Barisan Nasional left the government in December 2026; Anwar says he keeps a majority.
+@sg
+李光耀|Lee Kuan Yew|总理|Prime Minister|1959|1990|建国总理。|Founding prime minister.
+吴作栋|Goh Chok Tong|总理|Prime Minister|1990|2004|协商作风。|A consultative style.
+李显龙|Lee Hsien Loong|总理|Prime Minister|2004|2024|二十年执政。|Twenty years in office.
+黄循财|Lawrence Wong|总理|Prime Minister|2024|2026|现任总理。|Prime minister today.
+尚达曼|Tharman Shanmugaratnam|总统|President|2023|2026|现任民选总统。|The elected president today.
+@bn
+苏丹哈桑纳尔|Sultan Hassanal Bolkiah|苏丹兼首相|Sultan and Prime Minister|1984|2026|1967年即位，1984年独立后兼首相。|On the throne since 1967, head of government since 1984.
+@ph
+阿奎纳多|Emilio Aguinaldo|总统|President|1899|1901|第一共和国总统。|President of the First Republic.
+罗哈斯|Manuel Roxas|总统|President|1946|1948|独立后首任。|First after independence.
+基里诺|Elpidio Quirino|总统|President|1948|1953|战后重建。|Postwar rebuilding.
+麦格赛赛|Ramon Magsaysay|总统|President|1953|1957|亲民，平定胡克起义。|Popular; ended the Huk revolt.
+加西亚|Carlos Garcia|总统|President|1957|1961|“菲律宾人优先”。|“Filipino First”.
+马卡帕加尔|Diosdado Macapagal|总统|President|1961|1965|提出沙巴声索。|Filed the Sabah claim.
+马科斯|Ferdinand Marcos|总统|President|1965|1986|军管专政，1986年下台。|Martial law; ousted in 1986.
+阿基诺夫人|Corazon Aquino|总统|President|1986|1992|人民力量革命。|People Power.
+拉莫斯|Fidel Ramos|总统|President|1992|1998|与摩洛民族解放阵线和约。|Peace with the Moro National Liberation Front.
+埃斯特拉达|Joseph Estrada|总统|President|1998|2001|民众抗议下台。|Ousted by protests.
+阿罗约|Gloria Macapagal Arroyo|总统|President|2001|2010|经济增长与争议。|Growth and controversy.
+阿基诺三世|Benigno Aquino III|总统|President|2010|2016|提起南海仲裁。|Brought the South China Sea arbitration.
+杜特尔特|Rodrigo Duterte|总统|President|2016|2022|扫毒战，亲近中国。后在国际刑院受审。|The drug war and a turn to China; later tried at the ICC.
+小马科斯|Ferdinand Marcos Jr.|总统|President|2022|2026|现任总统。2026年副总统莎拉·杜特尔特被弹劾定罪，索托接任。|President today. Vice President Sara Duterte was convicted on impeachment in 2026; Tito Sotto succeeded.
+@th
+披汶·颂堪|Phibun Songkhram|总理|Prime Minister|1938|1944|改国名泰国，二战中与日结盟。|Renamed the country Thailand; allied with Japan.
+比里·帕侬荣|Pridi Banomyong|总理|Prime Minister|1946|1946|1932年政变与自由泰运动领袖。|Leader of 1932 and the Free Thai movement.
+沙立|Sarit Thanarat|总理|Prime Minister|1959|1963|军人强权，发展主义。|Military strongman of development.
+他侬|Thanom Kittikachorn|总理|Prime Minister|1963|1973|1973年学生运动中下台。|Fell to the 1973 student uprising.
+炳·廷素拉暖|Prem Tinsulanonda|总理|Prime Minister|1980|1988|稳定与经济起飞。|Stability and take-off.
+川·立派|Chuan Leekpai|总理|Prime Minister|1997|2001|应对亚洲金融危机。|Handled the Asian financial crisis.
+他信|Thaksin Shinawatra|总理|Prime Minister|2001|2006|民粹政策，政变下台。|Populist programmes; removed by coup.
+英拉|Yingluck Shinawatra|总理|Prime Minister|2011|2014|首位女总理。|First woman prime minister.
+巴育|Prayut Chan-o-cha|总理|Prime Minister|2014|2023|政变上台。|Came in by coup.
+赛塔|Srettha Thavisin|总理|Prime Minister|2023|2024|法院裁定下台。|Removed by court ruling.
+佩通坦|Paetongtarn Shinawatra|总理|Prime Minister|2024|2025|与洪森通话风波后被裁下台。|Removed after the leaked call with Hun Sen.
+阿努廷|Anutin Charnvirakul|总理|Prime Minister|2025|2026|现任总理，2026年2月大选后连任。|Prime minister today, returned after the February 2026 election.
+@vn
+胡志明|Ho Chi Minh|国家主席|President|1945|1969|独立宣言与抗战领袖。|Declared independence and led the wars.
+吴廷琰|Ngo Dinh Diem|南越总统|President of South Vietnam|1955|1963|1963年政变中被杀。|Killed in the 1963 coup.
+阮文绍|Nguyen Van Thieu|南越总统|President of South Vietnam|1965|1975|西贡政权末期领导人。|Led Saigon's last decade.
+黎笋|Le Duan|党总书记|Party General Secretary|1960|1986|统一与战后时期。|War, reunification and after.
+阮文灵|Nguyen Van Linh|党总书记|Party General Secretary|1986|1991|推行革新开放。|Launched Doi Moi.
+阮富仲|Nguyen Phu Trong|党总书记|Party General Secretary|2011|2024|反腐“熔炉”。|The anti-corruption furnace.
+苏林|To Lam|总书记兼国家主席|General Secretary and President|2024|2026|现任最高领导人，2026年4月兼任国家主席。|Top leader today, also state president from April 2026.
+黎明兴|Le Minh Hung|政府总理|Prime Minister|2026|2026|2026年4月当选。|Elected April 2026.
+@kh
+诺罗敦·西哈努克|Norodom Sihanouk|国王／首相／国家元首|King, premier, head of state|1953|1970|独立与中立外交。|Independence and neutrality.
+朗诺|Lon Nol|总统|President|1970|1975|政变建立高棉共和国。|Coup and the Khmer Republic.
+波尔布特|Pol Pot|总理|Prime Minister|1976|1979|红色高棉，大量人口死亡。|Khmer Rouge rule with mass death.
+韩桑林|Heng Samrin|人民革命党领导人|Head of state|1979|1992|越南支持的政权。|The Vietnam-backed government.
+诺罗敦·西哈努克（复位）|Norodom Sihanouk (restored)|国王|King|1993|2004|恢复君主立宪。|Restored monarchy.
+洪森|Hun Sen|首相|Prime Minister|1985|2023|近四十年掌权，现任参议院主席。|Nearly four decades in power; now Senate president.
+诺罗敦·西哈莫尼|Norodom Sihamoni|国王|King|2004|2026|现任国王。|The king today.
+洪玛奈|Hun Manet|首相|Prime Minister|2023|2026|现任首相。|Prime minister today.
+@la
+凯山·丰威汉|Kaysone Phomvihane|总理／主席|Prime Minister, President|1975|1992|人民民主共和国缔造者。|Builder of the people's republic.
+苏发努冯|Souphanouvong|国家主席|President|1975|1986|“红色亲王”。|The “Red Prince”.
+坎代·西潘敦|Khamtai Siphandone|国家主席|President|1998|2006|市场改革延续。|Carried on market reform.
+通伦·西苏里|Thongloun Sisoulith|总书记兼国家主席|General Secretary and President|2021|2026|现任最高领导人，2026年连任。|Top leader today, re-elected in 2026.
+宋赛·西潘敦|Sonexay Siphandone|总理|Prime Minister|2022|2026|2026年10月转任国会主席。|Moved to the National Assembly presidency in October 2026.
+沙伦赛·贡玛西|Saleumxay Kommasith|总理|Prime Minister|2026|2026|2026年10月起任总理。|Prime minister since October 2026.
+@mm
+昂山|Aung San|临时政府领导人|Head of interim government|1946|1947|独立之父，1947年遇刺。|Father of independence, assassinated in 1947.
+吴努|U Nu|总理|Prime Minister|1948|1962|议会民主时期。|The parliamentary years.
+奈温|Ne Win|军政首脑|Military ruler|1962|1988|“缅甸式社会主义”与闭关。|The Burmese Way to Socialism and isolation.
+丹瑞|Than Shwe|军政首脑|Military ruler|1992|2011|迁都内比都。|Moved the capital to Naypyidaw.
+吴登盛|Thein Sein|总统|President|2011|2016|开放改革。|Opening and reform.
+昂山素季|Aung San Suu Kyi|国务资政|State Counsellor|2016|2021|政变后被拘押。|Detained since the coup.
+敏昂莱|Min Aung Hlaing|总统（政变后掌权）|President (in power since the coup)|2021|2026|2021年政变，2026年4月就任总统。|Took power in 2021; president from April 2026.
+@tl
+沙纳纳·古斯芒|Xanana Gusmao|总统／总理|President, then Prime Minister|2002|2026|抵抗运动领袖；2007至2015年及2023年起任总理。|Resistance leader; prime minister 2007–15 and since 2023.
+马里·阿尔卡蒂里|Mari Alkatiri|总理|Prime Minister|2002|2006|首任总理。|First prime minister.
+若泽·拉莫斯-奥尔塔|Jose Ramos-Horta|总统|President|2022|2026|诺贝尔和平奖得主，2007至2012年曾任总统。|Nobel peace laureate, also president 2007–12.

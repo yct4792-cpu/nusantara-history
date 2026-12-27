@@ -1,0 +1,228 @@
+-45000||prehist|3|苏拉威西|苏拉威西与婆罗洲的洞穴壁画|Cave art in Sulawesi and Borneo|世界上最早的具象壁画之一出现在苏拉威西石灰岩洞。|Some of the world's oldest figurative paintings appear in the limestone caves of Sulawesi.
+-3000||austro|6|吕宋|南岛语族抵达菲律宾|Austronesians reach the Philippines|从台湾南下的航海者开始扩散到整个群岛。|Seafarers from Taiwan began spreading through the islands.
+-500||dongson|3|红河|东山铜鼓传遍群岛|Dong Son drums travel the islands|越北铸造的大铜鼓出现在半岛、苏门答腊、爪哇和东部群岛。|Great drums cast in the north turn up across the peninsula and islands.
+-111||north|0|河内|汉朝置交趾等郡|Han commanderies in the north|南越国灭亡后，越北进入长期的郡县时代。|After Nanyue fell, northern Vietnam entered a long provincial age.
+40|43|north|1|河内|征氏姐妹起义|The Trung sisters' revolt|一度攻下数十城称王，后被马援平定。|They took dozens of towns before Ma Yuan crushed them.
+192||champa|0|顺化|林邑立国|Linyi (Champa) is founded|区连在日南郡象林县起事。|Sri Mara rose in the southern Han county of Xianglin.
+245||funan|6|俄厄|吴国使者到扶南|Wu envoys visit Funan|康泰、朱应留下对扶南与南海诸国的记录。|Kang Tai and Zhu Ying wrote the first accounts of Funan and the southern seas.
+400||kutai|2|库泰|牟罗跋摩石柱碑|Mulawarman's pillars|群岛最早的梵文碑铭。|The earliest Sanskrit inscriptions in the islands.
+414||tarum|2|雅加达|法显途经耶婆提|Faxian at Yepoti|东晋僧人从斯里兰卡回国，遇风停留南海岛国。|The pilgrim monk, sailing home from Sri Lanka, was delayed there by storms.
+450||tarum|4|雅加达|补那跋摩开运河|Purnawarman digs canals|图古碑记载开河治水。|The Tugu inscription records a great canal.
+550||chenla|1|三波坡雷古|真腊取代扶南|Chenla overtakes Funan|高棉人的内陆政权兴起。|An inland Khmer power rose.
+602||north|1|河内|隋军重新控制交州|Sui retake Jiaozhou|李氏万春国结束。|The end of the Ly state of Van Xuan.
+605||champa|1|美山|隋军攻破林邑都城|Sui sack the Linyi capital|掠走金人庙主。|The army carried off golden ancestral tablets.
+671||srivijaya|2|巨港|义净抵达室利佛逝|Yijing arrives at Srivijaya|唐僧义净在此学梵文语法半年，再往印度。|The Tang monk studied Sanskrit grammar before going on to India.
+679||north|0|河内|唐设安南都护府|The Protectorate of Annam|“安南”之名由此而来。|The origin of the name Annam.
+683||srivijaya|0|巨港|葛都干武吉碑|The Kedukan Bukit inscription|记载国王率军出征求“悉地”，是古马来语最早的碑铭之一。|One of the oldest Old Malay texts, recording a king's expedition.
+732||mataram|0|日惹|坎加尔碑：桑贾耶即位|The Canggal inscription|中爪哇王统的开端记录。|The opening record of the Central Javanese line.
+767||champa|1|芽庄|海上来袭毁占婆神庙|Raid from the sea on Champa|碑铭称来自“阇婆”。|The inscription blames raiders from Java.
+802||angkor|0|荔枝山|阇耶跋摩二世灌顶|Jayavarman II's consecration|传统上视为吴哥王朝开始。|Taken as the founding of Angkor.
+802||pyu|6|卑谬|骠国使团到长安|A Pyu mission to Chang'an|乐舞三十多曲，白居易写诗记之。|Their music inspired a poem by Bai Juyi.
+832||pyu|1|卑谬|南诏掠骠国|Nanzhao raids the Pyu|骠国衰落。|The Pyu cities declined.
+825||mataram|2|婆罗浮屠|婆罗浮屠建成|Borobudur completed|世界最大的佛教纪念建筑之一。|One of the largest Buddhist monuments on earth.
+856||mataram|2|普兰巴南|普兰巴南湿婆神庙落成|Prambanan dedicated|印度教三神庙群。|A great Hindu temple complex.
+860||srivijaya|2|那烂陀|室利佛逝王在那烂陀建寺|A Srivijayan house at Nalanda|铜板记载婆罗弗多罗的捐赠。|A copper plate records Balaputradewa's endowment.
+900||tondo|0|马尼拉|拉古纳铜版铭文|The Laguna Copperplate|菲律宾现存最早的纪年文书。|The oldest dated document from the Philippines.
+929||mataram|0|特洛乌兰|爪哇王都东迁|The court moves to East Java|可能与火山喷发和政治变动有关。|Perhaps driven by eruptions and politics.
+938||north|1|白藤江|白藤江之战|The first battle of Bach Dang|吴权插木桩于河中大破南汉水军。|Ngo Quyen staked the river and destroyed the Southern Han fleet.
+968||daiviet|0|华闾|丁部领建大瞿越|Dai Co Viet founded|越南独立王朝的确立。|The independent monarchy took shape.
+1001||tondo|6|武端|蒲端向宋朝贡|Butuan's mission to the Song|菲律宾南部港邦求得朝贡待遇。|A southern Philippine port sought recognition.
+1006|1016|mataram|1|特洛乌兰|爪哇首都覆灭|The fall of Dharmawangsa's capital|称为“大劫难”。|Remembered as the Great Calamity.
+1009||daiviet|0|河内|李朝建立|The Ly dynasty begins|次年迁都升龙。|The capital moved to Thang Long the next year.
+1025||srivijaya|1|巨港|朱罗王朝远征|The Chola raid|室利佛逝的海上霸权受重创。|Srivijaya's sea power never fully recovered.
+1044||pagan|0|蒲甘|阿奴律陀即位|Anawrahta takes the throne|缅甸第一次统一。|Burma's first unification began.
+1042||kediri|0|谏义里|艾尔朗加分国|Airlangga divides his realm|分为章加拉与班查鲁（谏义里）。|Into Janggala and Panjalu (Kediri).
+1057||pagan|2|直通|缅王取直通|Pagan takes Thaton|孟人佛教文化北传。|Mon Buddhist learning moved north.
+1070||daiviet|3|河内|建文庙|The Temple of Literature|儒学在大越的象征。|The emblem of Confucian learning in Dai Viet.
+1077||daiviet|1|河内|李常杰击退宋军|Ly Thuong Kiet holds off the Song|宋越议和划界。|Peace and a boundary followed.
+1113||angkor|3|吴哥窟|建吴哥窟|Angkor Wat begun|苏利耶跋摩二世的神庙陵墓。|Suryavarman II's temple and tomb.
+1177||champa|1|吴哥窟|占婆水师攻破吴哥|The Cham sack Angkor|沿湄公河、洞里萨湖突袭。|A surprise attack up the Mekong and Tonle Sap.
+1181||angkor|0|吴哥窟|阇耶跋摩七世即位|Jayavarman VII takes power|大乘佛教王，广建医院。|A Mahayana king who built hospitals.
+1222||singhasari|1|玛琅|庚·安洛击败谏义里|Ken Arok overthrows Kediri|信诃沙里时代开始。|The Singhasari age began.
+1225||daiviet|0|河内|陈朝代李朝|The Tran replace the Ly|通过联姻与禅让。|Through marriage and abdication.
+1238||sukhothai|0|素可泰|素可泰立国|Sukhothai founded|泰人摆脱高棉。|The Thai broke from Khmer rule.
+1250||langkasuka|6|洛坤|单马令王远征斯里兰卡|Tambralinga sails to Sri Lanka|半岛王国昙罗婆奴的海上行动。|King Chandrabhanu of the peninsula sent a force to Sri Lanka.
+1258||daiviet|1|河内|第一次抗蒙|First Mongol invasion|蒙古军占升龙后撤退。|The Mongols took the capital and withdrew.
+1275||singhasari|6|占碑|帕马拉玉远征|The Pamalayu expedition|爪哇力量进入苏门答腊。|Java moved into Sumatra.
+1285||daiviet|1|河内|第二次抗元|Second Yuan invasion|陈兴道指挥反攻。|Tran Hung Dao led the counter-attack.
+1287||pagan|1|蒲甘|元军入缅|The Yuan reach Burma|蒲甘帝国瓦解。|The Pagan empire broke apart.
+1288||daiviet|1|白藤江|白藤江大捷|Bach Dang again|元水军全军覆没。|The Yuan fleet was destroyed.
+1292||pasai|6|巴赛|马可波罗记苏门答腊伊斯兰港市|Marco Polo in Sumatra|记八儿剌（Perlak）居民已信伊斯兰。|He noted that Perlak had turned Muslim.
+1292||lanna|0|清迈|兰纳建立|Lan Na takes shape|1296年建清迈。|Chiang Mai was built in 1296.
+1293||singhasari|1|泗水|元军征爪哇|Yuan fleet lands in Java|韦查耶借刀杀敌后反击元军。|Wijaya used the invaders then expelled them.
+1293||majapahit|0|特洛乌兰|满者伯夷建立|Majapahit founded|韦查耶即位。|Wijaya was crowned.
+1297||pasai|2|巴赛|马利克·沙里卒|Death of Malik al-Salih|其墓碑是苏丹国存在的实证。|His gravestone is hard evidence of the sultanate.
+1299||tumasik|0|新加坡|淡马锡兴起|Temasek rises|《马来纪年》的新加坡拉王国。|The Singapura of the Malay Annals.
+1303||kedah|2|登嘉楼|登嘉楼碑|The Terengganu stone|最早的爪夷文马来语碑，记伊斯兰律法（年代有不同读法）。|The oldest Jawi Malay text, on Islamic law; its date is read differently.
+1331||majapahit|0|特洛乌兰|加查·玛达任首相、立帕拉帕誓言|Gajah Mada's Palapa oath|发誓未统一努沙登加拉前不享乐。|He swore to abstain until Nusantara was won.
+1343||majapahit|1|巴厘|征服巴厘|Bali conquered|爪哇化加深。|Javanese influence deepened.
+1345||pasai|6|巴赛|伊本·白图泰访苏门答腊|Ibn Battuta at Pasai|记苏丹虔诚好学。|He praised the sultan's learning.
+1351||ayutthaya|0|大城|阿瑜陀耶建城|Ayutthaya founded|暹罗的首都四百年。|Siam's capital for four centuries.
+1353||lanxang|0|琅勃拉邦|法昂建澜沧|Lan Xang founded|老挝统一。|The Lao lands united.
+1357||majapahit|1|特洛乌兰|布巴惨案|The Bubat tragedy|巽他公主身亡。|The Sunda princess died.
+1365||majapahit|3|特洛乌兰|《爪哇史颂》写成|The Nagarakretagama|记录满者伯夷宫廷与属地。|A court poem listing the realm's dependencies.
+1377||srivijaya|1|巨港|爪哇灭三佛齐残部|Java crushes old Srivijaya|巨港一度无主。|Palembang was left leaderless.
+1390||champa|1|河内|制蓬峨战死|Death of Che Bong Nga|占婆攻势终结。|The Cham offensive ended.
+1400||melaka|0|马六甲|马六甲建城|Melaka founded|约1400年。|Around 1400.
+1405||melaka|6|马六甲|郑和首次下西洋|Zheng He's first voyage|此后多次停靠爪哇、巨港、马六甲。|The fleets called at Java, Palembang and Melaka again and again.
+1408||brunei|6|南京|渤泥王访明并逝于南京|The king of Boni dies in Nanjing|明廷以王礼安葬。|The Ming buried him with royal honours.
+1411||melaka|6|南京|马六甲王亲朝明朝|Melaka's king visits China|拜里米苏拉率王室使团。|Parameswara led a large party.
+1417||sulu|6|德州|苏禄东王访明|A Sulu king visits China|归途病逝德州，后人留居。|He died at Dezhou; descendants stayed.
+1431||angkor|1|吴哥窟|吴哥陷落与南迁|Angkor abandoned as capital|政治中心移往金边一带。|The court moved toward Phnom Penh.
+1445||melaka|1|马六甲|击退暹罗|Siam beaten off|敦霹雳崭露头角。|Tun Perak made his name.
+1459||melaka|0|马六甲|曼苏尔沙时代|The reign of Mansur Shah|马六甲版图与声望顶峰。|Melaka at its height.
+1471||champa|1|归仁|毗阇耶陷落|Vijaya falls|占婆大国时代结束。|The end of Champa as a great power.
+1475||demak|0|淡目|淡目建国|Demak founded|爪哇首个伊斯兰苏丹国。|Java's first sultanate.
+1479||le|1|琅勃拉邦|黎军攻老挝|Dai Viet invades Laos|一度占琅勃拉邦。|Luang Prabang was taken for a time.
+1483||le|0|河内|《洪德法典》定型|The Hong Duc code|保护妇女财产权等条款受称道。|Noted for women's property rights.
+1496||aceh|0|班达亚齐|亚齐立国|Aceh founded|苏门答腊北端的新强权。|A new power at Sumatra's tip.
+1511||portmelaka|1|马六甲|葡萄牙攻陷马六甲|Portugal takes Melaka|马来世界的中心转移。|The centre of the Malay world moved.
+1512||ternate|5|德那地|葡萄牙人抵香料群岛|Portuguese reach Maluku|与德那地合作建堡。|They allied with Ternate and built a fort.
+1521||spanph|6|宿务|麦哲伦抵菲律宾、死于麦克坦|Magellan and Lapulapu|拉普拉普击败西班牙人。|Lapulapu beat the Europeans at Mactan.
+1521||tidore|6|蒂多雷|麦哲伦船队到蒂多雷|Magellan's ships at Tidore|完成首次环球航行的一段。|Part of the first circumnavigation.
+1527||banten|1|雅加达|巽他格拉巴改名雅加达|Sunda Kelapa becomes Jayakarta|淡目将领法塔希拉取胜。|Fatahillah's victory.
+1528||johor|0|柔佛|柔佛王朝建立|The Johor sultanate|马六甲正统的延续。|Melaka's heir.
+1550||toungoo|0|勃固|莽应龙即位|Bayinnaung's reign|大陆最大帝国之一。|One of the largest empires of the mainland.
+1565||spanph|0|宿务|西班牙在宿务殖民|Spain settles at Cebu|三百年殖民开始。|Three centuries of rule began.
+1569||toungoo|1|大城|阿瑜陀耶首次陷落|Ayutthaya first falls|成为缅甸属国。|Siam became a vassal.
+1571||spanph|5|马尼拉|马尼拉建城、大帆船开航|Manila and the galleons|连接中国、菲律宾、墨西哥。|Linking China, the Philippines and Mexico.
+1575||ternate|1|德那地|德那地逐葡|Ternate expels the Portuguese|巴布拉苏丹取胜。|Sultan Babullah's victory.
+1578||brunei|1|文莱|西班牙攻文莱|Spain attacks Brunei|“卡斯蒂利亚战争”。|The Castilian War.
+1593||ayutthaya|1|素攀|纳黎萱象战|Naresuan's elephant duel|泰国传统记忆中的独立象征。|A symbol of independence in Thai memory.
+1596||banten|5|万丹|荷兰船队首抵万丹|The first Dutch fleet at Banten|香料竞争进入新阶段。|A new phase in the spice race.
+1602||voc|5|雅加达|荷兰东印度公司成立|The VOC is founded|可发动战争、订约的股份公司。|A company with power to wage war and sign treaties.
+1605||gowa|2|望加锡|望加锡王改奉伊斯兰|Makassar turns Muslim|南苏拉威西伊斯兰化加速。|Islam spread through South Sulawesi.
+1607||aceh|0|班达亚齐|伊斯干达·慕达即位|Iskandar Muda's reign|亚齐黄金时代。|Aceh's golden age.
+1619||voc|0|雅加达|荷兰建巴达维亚|Batavia founded|昆攻占雅加达重建。|Coen razed Jayakarta and built Batavia.
+1621||voc|1|班达|班达群岛屠杀|The Banda massacre|为垄断肉豆蔻，原住民几近灭绝。|The islanders were nearly wiped out for nutmeg.
+1623||voc|6|安汶|安汶事件|The Amboyna massacre|荷兰处死英国商人，英国转向印度。|The Dutch executed Englishmen; England turned to India.
+1628|1629|matar2|1|雅加达|阿贡两围巴达维亚|Sultan Agung besieges Batavia|均告失败。|Both failed.
+1641||portmelaka|1|马六甲|荷兰与柔佛夺取马六甲|Melaka falls to the Dutch|葡属时代结束。|The Portuguese age ended.
+1656||ayutthaya|6|大城|纳莱王对外开放|Narai opens Siam|法国使团、波斯商人云集。|French missions and Persian traders arrived.
+1667||gowa|0|望加锡|蓬加亚条约|The Treaty of Bongaya|荷兰控制望加锡贸易。|The Dutch took control of Makassar's trade.
+1682||banten|0|万丹|万丹受荷兰控制|Banten under the VOC|爪哇西部落入公司。|West Java fell to the company.
+1699||johor|0|柔佛|柔佛末代马六甲直系君主遇刺|The last Melaka-line ruler is killed|王系更替引发百年纷争。|A century of dispute followed.
+1722||bugis|0|宾坦|布吉斯人任副王|A Bugis viceroy in Riau|马来—布吉斯盟约。|The Malay–Bugis pact.
+1740||voc|1|雅加达|红溪惨案|The 1740 Batavia massacre|数千华人遇害。|Thousands of Chinese were killed.
+1752||konbaung|0|瑞冒|雍籍牙起兵建贡榜|The Konbaung rise|缅甸再度统一。|Burma reunified.
+1755||courts|0|日惹|吉扬蒂条约|The Treaty of Giyanti|马打兰一分为二。|Mataram split.
+1767||konbaung|1|大城|阿瑜陀耶覆灭|The fall of Ayutthaya|郑信随即复国。|Taksin soon restored Siam.
+1777||lanfang|0|东万律|兰芳公司成立|Lanfang founded|罗芳伯任大总制。|Luo Fangbo became its head.
+1782||chakri|0|曼谷|曼谷王朝建立|The Bangkok dynasty|拉玛一世定都曼谷。|Rama I made Bangkok the capital.
+1784||bugis|1|马六甲|拉惹哈芝攻马六甲战死|Raja Haji falls at Melaka|荷兰随后控制廖内。|The Dutch then seized Riau.
+1786||straits|0|槟城|英国占槟榔屿|The British take Penang|莱特与吉打苏丹立约。|Light's deal with Kedah.
+1799||voc|0|雅加达|荷兰东印度公司解散|The VOC is dissolved|领地转归荷兰政府。|Its lands passed to the state.
+1802||nguyen|0|顺化|阮福映统一越南|Gia Long unifies Vietnam|建立阮朝。|The Nguyen dynasty.
+1811|1816|indies|0|雅加达|英国短暂统治爪哇|The British interregnum in Java|莱佛士任副总督。|Raffles governed as lieutenant-governor.
+1815||indies|4|松巴哇|坦博拉火山大喷发|The Tambora eruption|次年全球“无夏之年”。|The next year was the “year without a summer”.
+1819||straits|0|新加坡|莱佛士在新加坡立约|Raffles founds British Singapore|自由港迅速繁荣。|The free port boomed.
+1821||chakri|1|亚罗士打|暹罗占吉打|Siam invades Kedah|苏丹流亡。|The sultan fled.
+1821|1837|pagaruyung|1|巴东|帕德里战争|The Padri War|宗教改革派与习俗派冲突，荷兰介入。|Reformists against custom, with Dutch intervention.
+1824||straits|0|新加坡|英荷条约|The Anglo-Dutch Treaty|马来世界分属两个帝国。|The Malay world split between two empires.
+1824|1826|burmabr|1|仰光|第一次英缅战争|The First Anglo-Burmese War|缅甸割让阿拉干、丹那沙林。|Burma ceded Arakan and Tenasserim.
+1825|1830|indies|1|日惹|爪哇战争|The Java War|迪博尼哥罗领导，二十万人死亡。|Diponegoro's war; some 200,000 died.
+1826||straits|0|槟城|海峡殖民地成立|The Straits Settlements|槟城、马六甲、新加坡合治。|Penang, Melaka and Singapore as one.
+1827||lanxang|1|万象|阿努王战败、万象被毁|Vientiane destroyed|老挝人大批迁往湄公河西岸。|Many Lao were moved across the river.
+1830||indies|5|雅加达|强迫种植制|The Cultivation System|农民须种出口作物。|Peasants were made to grow export crops.
+1834||nguyen|1|金边|越南直接管治柬埔寨|Vietnam governs Cambodia|引发高棉起义。|It sparked a Khmer revolt.
+1841||sarawak|0|古晋|布洛克任砂拉越拉惹|James Brooke becomes Rajah|文莱授权。|Appointed by Brunei.
+1848||malaya|5|太平|拉律发现锡矿|Tin found in Larut|华工与会党涌入。|Miners and societies poured in.
+1852||burmabr|1|仰光|第二次英缅战争|The Second Anglo-Burmese War|下缅甸归英。|Lower Burma annexed.
+1855||chakri|5|曼谷|鲍林条约|The Bowring Treaty|暹罗开放自由贸易。|Siam opened to free trade.
+1858||indochina|1|岘港|法西联军攻岘港|French attack on Da Nang|法国殖民越南开始。|The French conquest began.
+1863||indochina|0|金边|柬埔寨成为法国保护国|French protectorate over Cambodia|诺罗敦国王签约。|King Norodom signed.
+1869||indies|5|亚齐|苏伊士运河开通影响群岛|Suez changes the islands|欧洲商船经马六甲海峡大增，亚齐成为目标。|Traffic through the straits surged and Aceh became a target.
+1871||siak|5|棉兰|日里烟草园扩张|Deli's tobacco boom|大批华工、爪哇工人。|Many Chinese and Javanese labourers came.
+1873|1912|aceh|1|班达亚齐|亚齐战争|The Aceh War|数万人死亡。|Tens of thousands died.
+1874||malaya|0|太平|邦咯条约|The Pangkor Treaty|参政官制度开始。|The Resident system began.
+1878||nborneo|0|霍洛|苏禄让与北婆罗洲权利|The Sulu grant|日后沙巴争议的依据。|The basis of the later Sabah dispute.
+1884||lanfang|1|东万律|兰芳公司灭亡|The end of Lanfang|荷军进占。|Dutch troops moved in.
+1884||nguyen|0|顺化|顺化条约|The Treaty of Hue|越南全境沦为保护国。|All Vietnam under protection.
+1885||burmabr|1|曼德勒|缅甸王朝灭亡|The end of the Burmese monarchy|锡袍王流放。|Thibaw exiled.
+1887||indochina|0|河内|法属印度支那联邦成立|French Indochina formed|老挝1893年并入。|Laos joined in 1893.
+1888||brunei|0|文莱|文莱、砂拉越、北婆罗洲成英保护地|British protection over northern Borneo|英国掌外交。|Britain took over foreign affairs.
+1893||chakri|0|曼谷|北榄事件|The Paknam incident|法舰逼暹罗割让老挝。|French gunboats forced Siam to give up Lao lands.
+1895||malaya|0|吉隆坡|马来联邦成立|The Federated Malay States|首府吉隆坡。|With Kuala Lumpur as capital.
+1896|1898|spanph|1|马尼拉|菲律宾革命|The Philippine Revolution|黎刹就义，卡蒂普南起义。|Rizal was executed; the Katipunan rose.
+1898||usph|0|马尼拉|菲律宾独立宣言与美西易手|Independence declared, then ceded to the US|阿奎纳多宣布独立，美国以巴黎条约接管。|Aguinaldo declared independence; the Treaty of Paris handed the islands to America.
+1899|1902|usph|1|马尼拉|美菲战争|The Philippine–American War|数十万平民死于战乱和疾病。|Hundreds of thousands of civilians died of war and disease.
+1906||indies|1|巴厘|巴厘普普坦|The Balinese puputan|王室与民众赴死。|Court and people walked into Dutch fire.
+1908||indies|0|雅加达|至善社成立|Budi Utomo founded|印尼民族运动开端。|The start of the national movement.
+1909||malaya|0|曼谷|英暹条约划界|The Anglo-Siamese Treaty|北马四州归英。|Four northern states passed to Britain.
+1912||indies|0|日惹|伊斯兰联盟与穆哈马迪亚|Sarekat Islam and Muhammadiyah|群众性组织兴起。|Mass organisations appeared.
+1914||ptimor|0|帝力|葡荷帝汶划界裁定|The Timor boundary award|今日东帝汶与西帝汶分界。|Roughly today's line.
+1928||indies|3|雅加达|青年誓言|The Youth Pledge|一个祖国、一个民族、一种语言：印度尼西亚。|One homeland, one people, one language: Indonesia.
+1930||indochina|0|河内|印度支那共产党成立|The Indochinese Communist Party|胡志明主持。|Under Ho Chi Minh.
+1932||chakri|0|曼谷|暹罗1932年革命|The 1932 revolution in Siam|君主立宪。|Constitutional monarchy.
+1935||usph|0|马尼拉|菲律宾自治邦成立|The Commonwealth of the Philippines|奎松任总统。|Quezon as president.
+1937||burmabr|0|仰光|缅甸与印度分治|Burma separated from India|学生与僧侣运动高涨。|Student and monk movements grew.
+1941||japan|1|哥打峇鲁|日军登陆哥打峇鲁与泰南|Japan lands in Malaya and Thailand|太平洋战争开始于此。|The Pacific War opened here too.
+1942||japan|1|新加坡|新加坡陷落与肃清|The fall of Singapore and Sook Ching|大量华人遇害。|Many Chinese were killed.
+1942||japan|1|雅加达|荷印投降|The Dutch East Indies surrender|日军占领全境。|Japan occupied the whole colony.
+1943||japan|5|北碧|泰缅铁路|The Burma Railway|战俘与亚洲劳工大量死亡。|Huge numbers of prisoners and Asian labourers died.
+1945||revolusi|0|雅加达|印尼宣布独立|Indonesia proclaims independence|8月17日，苏加诺与哈达。|17 August, Sukarno and Hatta.
+1945||vnwars|0|河内|越南宣布独立|Vietnam declares independence|9月2日胡志明于河内宣读宣言。|Ho Chi Minh, 2 September.
+1945||revolusi|1|泗水|泗水战役|The Battle of Surabaya|11月10日成为英雄节。|10 November became Heroes' Day.
+1946||m_ph|0|马尼拉|菲律宾独立|The Philippines becomes independent|7月4日。|4 July.
+1946||malaya|0|吉隆坡|马来亚联合邦计划引发反对|The Malayan Union and its opponents|巫统成立，1948年改为联合邦。|UMNO formed; the Federation replaced it in 1948.
+1947||m_mm|0|仰光|昂山遇刺|Aung San assassinated|彬龙协议签订数月后。|Months after the Panglong Agreement.
+1948||m_mm|0|仰光|缅甸独立|Burma becomes independent|内战随即爆发。|Civil war followed at once.
+1948|1960|malaya|1|怡保|马来亚紧急状态|The Malayan Emergency|英联邦军队与马共作战。|Commonwealth forces against the Malayan Communist Party.
+1949||revolusi|0|雅加达|荷兰移交主权|The Dutch transfer sovereignty|圆桌会议结果。|After the Round Table Conference.
+1953||m_kh|0|金边|柬埔寨独立|Cambodia independent|西哈努克的“皇家十字军”。|Sihanouk's royal crusade.
+1954||vnwars|1|奠边府|奠边府战役与日内瓦协定|Dien Bien Phu and Geneva|越南暂时分为南北。|Vietnam divided for the time being.
+1954||asean|6|马尼拉|东南亚条约组织成立|SEATO is formed|泰、菲为成员。|Thailand and the Philippines joined.
+1955||revolusi|6|万隆|万隆亚非会议|The Bandung Conference|29国首脑，十项原则。|29 states and ten principles.
+1957||m_my|0|吉隆坡|马来亚独立|Malaya becomes independent|8月31日。|31 August.
+1961||asean|6|曼谷|东南亚联盟（ASA）|The Association of Southeast Asia|马、菲、泰，东盟前身。|Malaya, the Philippines and Thailand, a forerunner.
+1963||m_my|0|吉隆坡|马来西亚成立|Malaysia is formed|9月16日。|16 September.
+1963|1966|konfront|1|古晋|印马对抗|Konfrontasi|边境冲突与外交断绝。|Border fighting and broken ties.
+1965||m_sg|0|新加坡|新加坡独立|Singapore becomes independent|8月9日。|9 August.
+1965|1966|m_id|1|雅加达|九三〇事件与大清洗|The 30 September Movement and mass killings|数十万人被杀，苏哈托上台。|Hundreds of thousands were killed; Suharto rose.
+1967||asean|6|曼谷|东盟成立|ASEAN is founded|《曼谷宣言》。|The Bangkok Declaration.
+1968||vnwars|1|顺化|春节攻势|The Tet Offensive|美国国内反战加剧。|Opposition in America grew.
+1969||m_my|0|吉隆坡|五一三事件|The 13 May riots|之后推行新经济政策。|The New Economic Policy followed.
+1970||m_kh|0|金边|朗诺政变|Lon Nol's coup|柬埔寨卷入战争。|Cambodia was drawn into war.
+1971||asean|6|吉隆坡|和平、自由与中立区宣言|The ZOPFAN declaration|东盟主张区域中立。|ASEAN's call for neutrality.
+1972||m_ph|0|马尼拉|马科斯实施军管|Martial law in the Philippines|直到1981年。|Lasting to 1981.
+1975||vnwars|1|西贡|西贡易手与三国政权更替|The fall of Saigon, Phnom Penh and Vientiane|印支战争结束。|The Indochina wars ended.
+1975|1979|m_kh|1|金边|红色高棉时期|The Khmer Rouge years|约150万至200万人死亡。|Some 1.5 to 2 million died.
+1975||m_tl|1|帝力|印尼进军东帝汶|Indonesia invades East Timor|次年宣布并入。|Annexed the following year.
+1976||asean|6|巴厘|首次东盟峰会与《友好合作条约》|The first summit and the Treaty of Amity|确立和平解决争端原则。|Peaceful settlement of disputes.
+1976||m_vn|0|河内|越南统一|Vietnam reunified|越南社会主义共和国。|The Socialist Republic.
+1978|1979|m_vn|1|金边|越南出兵推翻红色高棉|Vietnam overthrows the Khmer Rouge|随后中越战争爆发。|War with China followed.
+1979||m_vn|1|河内|中越边境战争|The Sino-Vietnamese War|短暂而激烈。|Short and fierce.
+1979||m_my|6|吉隆坡|印支难民潮|The boat people crisis|东南亚各国设难民营。|Camps across the region.
+1984||m_bn|0|文莱|文莱独立并入盟|Brunei independent, joins ASEAN|1月。|January.
+1986||m_ph|0|马尼拉|人民力量革命|People Power|马科斯流亡。|Marcos fled.
+1986||m_vn|5|河内|越南革新开放|Doi Moi begins|市场经济改革。|Market reforms.
+1988||m_mm|0|仰光|8888民主运动|The 8888 uprising|昂山素季登上政治舞台。|Aung San Suu Kyi emerged.
+1991||m_kh|0|金边|巴黎和平协定|The Paris Peace Accords|联合国过渡权力机构进驻。|The UN transitional authority followed.
+1992||asean|5|新加坡|东盟自由贸易区|The ASEAN Free Trade Area|逐步降税。|Tariffs came down step by step.
+1997||asean|5|曼谷|亚洲金融危机|The Asian financial crisis|从泰铢贬值开始。|It began with the baht.
+1997||asean|0|吉隆坡|老挝、缅甸入盟|Laos and Myanmar join|柬埔寨1999年加入。|Cambodia followed in 1999.
+1998||m_id|0|雅加达|苏哈托下台与改革时代|Suharto falls, Reformasi|排华暴乱也在同年发生。|Anti-Chinese riots came the same year.
+1999||m_tl|0|帝力|东帝汶公投|East Timor votes for independence|随后暴力引来国际部队。|Violence followed, then an international force.
+2002||m_tl|0|帝力|东帝汶建国|Timor-Leste becomes a state|5月20日。|20 May.
+2002||m_my|0|吉隆坡|国际法院判西巴丹归马|The ICJ awards Sipadan to Malaysia|印尼接受。|Indonesia accepted.
+2002||asean|6|金边|《南海各方行为宣言》|The South China Sea Declaration|与中国签署。|Signed with China.
+2004||m_id|4|班达亚齐|印度洋海啸|The Indian Ocean tsunami|亚齐受灾最重。|Aceh was hit hardest.
+2005||m_id|0|班达亚齐|亚齐和平协议|The Helsinki peace for Aceh|结束近三十年冲突。|Ending nearly thirty years of conflict.
+2007||asean|0|新加坡|《东盟宪章》签署|The ASEAN Charter|2008年生效。|In force from 2008.
+2008||m_sg|0|新加坡|白礁案判决|The Pedra Branca ruling|白礁归新，中岩礁归马。|Pedra Branca to Singapore, Middle Rocks to Malaysia.
+2013||m_my|1|拿笃|拿笃入侵事件|The Lahad Datu incursion|苏禄武装登陆沙巴。|Armed Sulu followers landed in Sabah.
+2014||m_ph|0|马尼拉|邦萨摩洛全面协议|The Bangsamoro agreement|马来西亚斡旋。|Brokered by Malaysia.
+2015||asean|5|吉隆坡|东盟共同体成立|The ASEAN Community|经济、政治安全、社会文化三支柱。|Economic, political-security and socio-cultural pillars.
+2016||m_ph|0|马尼拉|南海仲裁裁决|The South China Sea award|中国不接受。|China rejects it.
+2017||m_mm|1|内比都|罗兴亚危机|The Rohingya crisis|七十多万人逃往孟加拉。|Over 700,000 fled to Bangladesh.
+2019||m_id|0|库泰|印尼宣布迁都|Indonesia announces a new capital|新都定名 Nusantara。|The new city is named Nusantara.
+2021||m_mm|0|内比都|缅甸政变与五点共识|The Myanmar coup and Five-Point Consensus|内战扩大。|Civil war spread.
+2024||m_id|0|雅加达|普拉博沃就任总统|Prabowo takes office|10月。|October.
+2025||m_th|1|柏威夏|泰柬边境战事|The Thai–Cambodian fighting|7月、12月两轮，12月27日停火。|Two rounds; ceasefire on 27 December.
+2025||m_tl|0|吉隆坡|东帝汶成为东盟第11国|Timor-Leste becomes the 11th member|10月吉隆坡峰会。|At the Kuala Lumpur summit in October.
+2026||m_vn|0|河内|苏林兼任国家主席|To Lam becomes state president too|4月；黎明兴任总理。|April; Le Minh Hung became premier.
+2026||m_mm|0|内比都|敏昂莱就任总统|Min Aung Hlaing becomes president|4月，军方主导的选举之后。|April, after military-run elections.
+2026||asean|6|马尼拉|菲律宾任东盟主席|The Philippines chairs ASEAN|《南海行为准则》仍未谈成。|The South China Sea code was still unfinished.
+2026||m_id|0|雅加达|印尼副总统更换|Indonesia changes vice president|吉布兰11月辞职，安迪·阿姆兰12月当选。|Gibran resigned in November; Amran was chosen in December.
+2026||m_ph|0|马尼拉|菲律宾副总统被弹劾定罪|The Philippine vice president is removed|12月17日定罪，索托12月24日就任。|Convicted 17 December; Sotto sworn in on the 24th.
+2026||m_my|0|吉隆坡|国阵撤出马来西亚联合政府|Barisan leaves Malaysia's government|12月，内阁改组。|December, followed by a reshuffle.

@@ -1,0 +1,36 @@
+单马锡／淡马锡|Temasek / Singapura|新加坡|Singapore|103.85|1.29|tumasik,melaka,straits,m_sg|马来语“狮城”是 Singapura。|Singapura means lion city.
+满剌加|Melaka|马六甲|Melaka|102.25|2.19|melaka,portmelaka,straits|明代译名“满剌加”。|Manlajia in Ming texts.
+渤泥|Boni / Brunei|文莱|Brunei|114.94|4.89|brunei,m_bn|“婆罗洲”之名与它同源。|The name Borneo comes from the same root.
+旧港／巨港|Palembang (Jiugang)|巴邻旁|Palembang|104.75|-2.99|srivijaya,majapahit|明代在此设旧港宣慰司。|The Ming named an office here.
+巽他格拉巴／查雅加达／巴达维亚|Sunda Kelapa / Batavia|雅加达|Jakarta|106.83|-6.18|sunda,banten,voc,indies,m_id|三个名字，三个时代。|Three names for three ages.
+阇婆|Javadvipa|爪哇岛|Java|110.4|-7.5|mataram,majapahit|中国古书对爪哇一带的称呼。|The old Chinese name for Java.
+须文答剌|Samudera|苏门答腊北部洛司马威一带|Near Lhokseumawe|97.14|5.18|pasai|“苏门答腊”岛名由此而来。|It gave Sumatra its name.
+大泥／北大年|Patani|北大年府|Pattani|101.25|6.87|patani,langkasuka|今属泰国。|Now in Thailand.
+羯荼|Kadaram|吉打|Kedah|100.45|5.7|kedah|泰米尔文献称 Kadaram。|Called Kadaram in Tamil.
+丁机宜|Trengganu|登嘉楼|Terengganu|103.13|5.33|kedah|马来语碑刻出土地。|Where the inscribed stone was found.
+槟榔屿|Prince of Wales Island|槟城|Penang|100.33|5.41|straits|英国曾称“威尔士亲王岛”。|Named for the Prince of Wales.
+龙牙门|Longyamen|新加坡吉宝港口一带|Keppel Harbour|103.82|1.26|tumasik|元代汪大渊记载的海峡。|A strait noted by Wang Dayuan.
+万老高／马鲁古|Maluku|马鲁古群岛|Moluccas|127.6|0.5|ternate,tidore|香料群岛。|The Spice Islands.
+苏禄|Sulu|霍洛|Jolo|121.0|6.05|sulu|今菲律宾南部。|In the southern Philippines.
+吕宋／东都|Tondo|马尼拉|Manila|120.98|14.6|tondo,spanph,usph,m_ph|中国人曾以“吕宋”称菲律宾。|Chinese called the islands Luzon.
+网巾礁老|Maguindanao|哥打巴托|Cotabato|124.25|7.2|maguindanao|明清史书译名。|The Ming–Qing name.
+占城|Champa (Vijaya)|归仁一带|Quy Nhon|109.1|13.9|champa|占城稻由此传出。|Home of Champa rice.
+交趾／安南|Jiaozhi / Annam|越南北部|Northern Vietnam|105.85|21.03|north,daiviet,le|河内古称大罗、升龙、东京。|Hanoi was Dai La, Thang Long and Tonkin.
+顺化（富春）|Phu Xuan|顺化|Hue|107.59|16.46|nguyen|阮朝都城。|The Nguyen capital.
+柴棍／西贡|Saigon|胡志明市|Ho Chi Minh City|106.7|10.78|indochina,vnwars|原为高棉人村落 Prey Nokor。|Once the Khmer town Prey Nokor.
+真腊|Chenla / Cambodia|柬埔寨|Cambodia|104.92|11.56|chenla,angkor|中国长期用“真腊”称柬埔寨。|China long called Cambodia Zhenla.
+暹罗|Siam|泰国|Thailand|100.5|13.75|ayutthaya,chakri,m_th|1939年改名泰国。|Renamed Thailand in 1939.
+蒲甘|Pagan|蒲甘|Bagan|94.86|21.17|pagan|2019年列入世界遗产。|A World Heritage site since 2019.
+勃固／白古|Pegu|勃固|Bago|96.48|17.33|avapegu,toungoo|孟人王都。|A Mon capital.
+掸邦／阿瓦|Ava|因瓦|Inwa|95.98|21.86|avapegu,konbaung|缅甸故都。|An old Burmese capital.
+南掌|Lan Xang|老挝琅勃拉邦|Luang Prabang|102.13|19.89|lanxang|清代称“南掌”。|Nanzhang in Qing records.
+八百媳妇|Lan Na|清迈|Chiang Mai|98.99|18.79|lanna|元明称“八百媳妇国”。|The Yuan–Ming name.
+罗斛|Lavo|华富里|Lopburi|100.65|14.8|dvaravati,ayutthaya|“暹罗”由暹与罗斛合称。|Siam and Lavo gave the name Xianluo.
+古泰|Kutai|东加里曼丹|East Kalimantan|116.99|-0.41|kutai|今印尼新首都在附近。|The new capital is near.
+坤甸|Pontianak|坤甸|Pontianak|109.34|-0.02|lanfang|兰芳公司附近的港口。|The port near Lanfang.
+古晋（砂朥越）|Sarawak (Kuching)|古晋|Kuching|110.34|1.55|sarawak|原为河名。|Sarawak was first a river.
+亚庇（哲斯顿）|Jesselton|哥打京那巴鲁|Kota Kinabalu|116.07|5.98|nborneo|1967年改名。|Renamed in 1967.
+西里伯斯／蒙嘉锡|Celebes (Makassar)|苏拉威西望加锡|Makassar|119.41|-5.14|gowa|欧洲人称苏拉威西为西里伯斯。|Europeans called Sulawesi Celebes.
+扶南外港俄厄|Oc Eo|越南安江省|An Giang|105.15|10.25|funan|出土罗马金币。|Roman coins were found here.
+明古连|Bencoolen|明古鲁|Bengkulu|102.27|-3.8|indies|英国曾据守，1824年换给荷兰。|British until exchanged in 1824.
+古邦／帝力|Dili|帝力|Dili|125.57|-8.56|ptimor,m_tl|帝汶檀香。|Timor sandalwood.

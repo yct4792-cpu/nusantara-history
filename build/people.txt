@@ -1,0 +1,57 @@
+义净|Yijing|635|713|0|srivijaya|唐僧，两次停留室利佛逝，写下南海佛教见闻。|Tang monk who studied at Srivijaya and described southern Buddhism.
+法称（金洲大师）|Dharmakirti of Suvarnadvipa|||0|srivijaya|苏门答腊高僧，印度阿底峡曾渡海从学。|The Sumatran master whom Atisha sailed to study with.
+周达观|Zhou Daguan|1266|1346|2|angkor|1296年随使赴吴哥，著《真腊风土记》。|Visited Angkor in 1296 and wrote The Customs of Cambodia.
+加查·玛达|Gajah Mada||1364|1|majapahit|满者伯夷首相，帕拉帕誓言。|Prime minister of the Palapa oath.
+普拉班扎|Mpu Prapanca|||2|majapahit|《爪哇史颂》作者。|Author of the Nagarakretagama.
+坦图拉尔|Mpu Tantular|||2|majapahit|《苏达索玛》作者，“求同存异”国训出处。|His Sutasoma gave Indonesia its motto, unity in diversity.
+陈兴道|Tran Hung Dao|1228|1300|1|daiviet|抗元统帅。|Commander against the Yuan.
+郑和|Zheng He|1371|1433|3|melaka|明代航海家，船队多次经过群岛。|The Ming admiral whose fleets crossed these waters.
+马欢|Ma Huan|1380|1460|2|melaka|随郑和出使，著《瀛涯胜览》。|Interpreter with Zheng He who described the ports.
+敦霹雳|Tun Perak||1498|1|melaka|马六甲最著名的宰相。|Melaka's great chief minister.
+汉都亚|Hang Tuah|||4|melaka|传说中的忠勇武士。|The legendary loyal warrior.
+敦斯里拉纳|Tun Sri Lanang|1565|1659|2|johor|整理《马来纪年》。|Compiler of the Malay Annals.
+伊本·白图泰|Ibn Battuta|1304|1369|3|pasai|摩洛哥旅行家，到访须文答剌。|Moroccan traveller who visited Pasai.
+苏南·卡利贾加|Sunan Kalijaga|||0|demak|九圣之一，以艺术传教。|A saint who taught through the arts.
+汉查·凡苏里|Hamzah Fansuri|||2|aceh|苏非诗人，马来诗体先驱。|Sufi poet, pioneer of Malay verse.
+阿尔布开克|Afonso de Albuquerque|1453|1515|3|portmelaka|攻占马六甲。|Conqueror of Melaka.
+麦哲伦|Ferdinand Magellan|1480|1521|3|spanph|1521年抵菲律宾。|Reached the Philippines in 1521.
+恩里克|Enrique of Malacca|||3|portmelaka|麦哲伦的马来通事。|Magellan's Malay interpreter.
+林凤|Lim Ah Hong (Limahong)|||1|spanph|1574年攻打马尼拉的闽粤海商武装首领。|Chinese sea captain who attacked Manila in 1574.
+尤素福长老|Sheikh Yusuf of Makassar|1626|1699|0|banten|望加锡学者，抗荷后流放南非，影响当地穆斯林。|Makassar scholar exiled to the Cape, a father of Islam there.
+阿隆·帕拉卡|Arung Palakka|1634|1696|1|gowa|布吉斯王子，联荷击败望加锡。|Bugis prince who joined the Dutch against Makassar.
+苏拉巴蒂|Untung Surapati|1660|1706|1|matar2|出身奴隶的抗荷领袖。|A former slave who led resistance.
+卡皮丹叶亚来|Yap Ah Loy|1837|1885|5|malaya|吉隆坡开埠时期的华人甲必丹。|Chinese Kapitan who rebuilt Kuala Lumpur.
+陈嘉庚|Tan Kah Kee|1874|1961|5|straits|侨领、实业家，办学与支援抗战。|Entrepreneur who funded schools and the war effort.
+黄仲涵|Oei Tiong Ham|1866|1924|5|indies|三宝垄“糖王”。|The sugar king of Semarang.
+阿卜杜拉·门希|Munshi Abdullah|1796|1854|2|straits|现代马来文学先驱。|Pioneer of modern Malay writing.
+拉惹阿里哈芝|Raja Ali Haji|1808|1873|2|bugis|廖内学者，《十二箴言诗》。|Riau scholar of the Gurindam.
+华莱士|Alfred Russel Wallace|1823|1913|3|indies|在群岛考察，独立提出自然选择，有“华莱士线”。|His years here led to natural selection and the Wallace Line.
+迪博尼哥罗|Diponegoro|1785|1855|1|indies|爪哇战争领袖。|Leader of the Java War.
+博尼奥尔教长|Tuanku Imam Bonjol|1772|1864|1|pagaruyung|帕德里战争领袖。|Leader in the Padri War.
+朱·尼亚·迪恩|Cut Nyak Dhien|1848|1908|1|aceh|亚齐抗荷女英雄。|Acehnese woman who led resistance.
+马打沙烈|Mat Salleh||1900|1|nborneo|北婆罗洲抗英领袖。|Resistance leader in North Borneo.
+伦达·杜亚|Rentap||1870|1|sarawak|砂拉越伊班抗布洛克领袖。|Iban leader against the Brookes.
+卡蒂妮|Kartini|1879|1904|4|indies|爪哇女性教育先驱。|Pioneer of women's education.
+黎刹|Jose Rizal|1861|1896|2|spanph|菲律宾民族英雄。|National hero of the Philippines.
+博尼法西奥|Andres Bonifacio|1863|1897|1|spanph|卡蒂普南领袖。|Founder of the Katipunan.
+潘佩珠|Phan Boi Chau|1867|1940|4|indochina|越南东游运动发起者。|Led Vietnam's “Go East” movement.
+陈马六甲|Tan Malaka|1897|1949|4|indies|革命思想家，活动于菲、新、暹等地。|Revolutionary thinker who moved across the region.
+扎巴|Za'ba|1895|1973|2|malaya|规范现代马来语语法。|Shaped modern Malay grammar.
+依布拉欣·耶谷|Ibrahim Yaakob|1911|1979|4|malaya|主张“大马来由”联合印尼。|Advocate of a Greater Malay union with Indonesia.
+苏加诺|Sukarno|1901|1970|6|m_id|印尼开国总统。|Indonesia's first president.
+哈达|Mohammad Hatta|1902|1980|6|m_id|首任副总统，合作社之父。|First vice president, father of cooperatives.
+苏迪曼|Sudirman|1916|1950|1|revolusi|印尼独立战争的总司令。|Commander in the revolution.
+胡志明|Ho Chi Minh|1890|1969|6|m_vn|越南革命领袖。|Leader of Vietnam's revolution.
+昂山|Aung San|1915|1947|6|m_mm|缅甸独立之父。|Father of Burmese independence.
+东姑阿都拉曼|Tunku Abdul Rahman|1903|1990|6|m_my|马来西亚国父。|Father of Malaysia.
+陈祯禄|Tan Cheng Lock|1883|1960|6|m_my|马华公会创会会长。|Founding president of the MCA.
+李光耀|Lee Kuan Yew|1923|2015|6|m_sg|新加坡建国总理。|Founding prime minister of Singapore.
+西哈努克|Norodom Sihanouk|1922|2012|6|m_kh|柬埔寨国王与政治家。|King and statesman.
+他纳·科曼|Thanat Khoman|1914|2016|6|asean|东盟创始人之一。|A founder of ASEAN.
+亚当·马利克|Adam Malik|1917|1984|6|asean|印尼外长，东盟创始人。|Indonesian foreign minister and ASEAN founder.
+拉蒙诺·梅洛|Nicolau Lobato|1946|1978|1|m_tl|东帝汶抵抗领袖。|Resistance leader of East Timor.
+昂山素季|Aung San Suu Kyi|1945||6|m_mm|民主运动领袖，诺贝尔和平奖。|Democracy leader and Nobel laureate.
+普拉姆迪亚|Pramoedya Ananta Toer|1925|2006|2|m_id|《人世间》作者。|Author of This Earth of Mankind.
+沙末赛益|A. Samad Said|1932||2|m_my|马来西亚国家文学奖得主。|Malaysian national laureate.
+P.南利|P. Ramlee|1929|1973|4|m_my|跨越新马的电影音乐巨匠。|Film and music great of Singapore and Malaysia.
+格桑|Gesang|1917|2010|4|m_id|《梭罗河》作者。|Composer of Bengawan Solo.
